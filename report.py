@@ -28,7 +28,7 @@ mpl.rcParams.update({
     "lines.solid_capstyle": "round", "legend.frameon": False, "legend.fontsize": 6.5, "savefig.dpi": 300,
     "savefig.bbox": "tight"})
 
-NAME = {"pretrained_hn": "Checked + hard negatives", "pretrained": "Checked labels", "scratch": "From scratch", "baseline": "Color histograms", "pretrained_raw": "Raw survey labels"}
+NAME = {"pretrained_hn": "Checked + hard negatives", "pretrained": "Checked labels", "scratch": "From scratch", "baseline": "Color histograms", "pretrained_raw": "All survey points"}
 COLOR = dict(zip(NAME, SERIES))
 TABLE = ["baseline", "scratch", "pretrained_raw", "pretrained", "pretrained_hn"]
 FINAL, THRESHOLDS = "pretrained_hn", [0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
